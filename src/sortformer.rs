@@ -202,7 +202,7 @@ pub struct Sortformer {
     n_sil_frames: usize,
     // Buffered streaming state (used by feed/flush)
     audio_buffer: Vec<f32>,
-    elapsed_samples: usize,
+    pub elapsed_samples: usize,
     // Mel filterbank (cached)
     mel_basis: Array2<f32>,
 }

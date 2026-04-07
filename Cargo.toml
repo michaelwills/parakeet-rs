@@ -38,6 +38,10 @@ name = "shared_model"
 path = "examples/shared_model.rs"
 
 [[example]]
+name = "diarize_only"
+path = "examples/diarize_only.rs"
+
+[[example]]
 name = "cohere"
 path = "examples/cohere.rs"
 required-features = ["cohere"]
