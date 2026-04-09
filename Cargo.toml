@@ -46,6 +46,14 @@ name = "cohere"
 path = "examples/cohere.rs"
 required-features = ["cohere"]
 
+[[example]]
+name = "asr_only"
+path = "examples/asr_only.rs"
+
+[[example]]
+name = "asr_streaming"
+path = "examples/asr_streaming.rs"
+
 [dependencies]
 ort = { version = "2.0.0-rc.12", default-features = false, features = ["std", "ndarray", "api-24"] }
 hound = "3.5"
