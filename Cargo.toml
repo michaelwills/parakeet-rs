@@ -40,6 +40,7 @@ path = "examples/shared_model.rs"
 [[example]]
 name = "diarize_only"
 path = "examples/diarize_only.rs"
+required-features = ["sortformer"]
 
 [[example]]
 name = "cohere"
@@ -67,7 +68,7 @@ realfft = "3"
 [dev-dependencies]
 
 [features]
-default = ["cpu", "ort-defaults"]
+default = ["cpu", "ort-defaults", "sortformer"]
 cpu = []
 ort-defaults = ["ort/default"]
 cuda = ["ort/cuda"]
